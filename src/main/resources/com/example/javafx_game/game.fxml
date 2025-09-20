@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="com.example.javafx_game.GameController" spacing="10">
+    <GridPane fx:id="gridPane" />
+    <Label fx:id="scoreLabel" text="Score: 0" />
+    <Label fx:id="linesLabel" text="Lines: 0" />
+</VBox>
