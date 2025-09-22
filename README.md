@@ -183,6 +183,7 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ## 👨‍💻 Author
 
+Waniya Masood
 Created with ❤️ using Java and JavaFX
 
 ---
